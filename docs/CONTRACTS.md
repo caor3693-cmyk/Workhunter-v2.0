@@ -93,7 +93,7 @@
 未知详情仍可打开并看到已取得事实及原文；空名单不是“没有企业参加”，空岗位片段不是“没有岗位招聘”。
 API 只提供结构化文本及安全链接；页面使用文本渲染，不直接执行或插入未经处理的来源 HTML。
 
-以下是合成字段示意，不是真实采集或覆盖证据；`field_observations` 按第 3 节逐项提供。
+以下合成片段只示意 `event_venue` 的状态，省略其他字段的证据。完整响应须按第 3 节逐项给出 `field_observations`。该片段不能用作完整响应样例或真实覆盖证据。
 
 ```json
 {
@@ -118,7 +118,7 @@ API 只提供结构化文本及安全链接；页面使用文本渲染，不直�
 | `GET /api/sources/status` | 学校来源的简明状态/最近成功时间，不公开内部路径、原始日志或凭据 |
 | `GET /health`、`GET /version` | 数据库可用性、明确构建标识和数据集标识；不等同业务覆盖验收 |
 
-机会列表参数：`school_key`、`campus_id`、`campus_unknown`、`kind`、`keyword`、`date_from`、`date_to`、`view`、`scope`、分页参数。
+机会列表参数：`school_key`、`campus_id`、`campus_unknown`、`kind`、`keyword`、`date_from`、`date_to`、`view`、`scope`、`offset`、`limit`。追加分页须携带首次查询返回的 `dataset_id`。
 `scope=electrical` 为默认：包括 `related / unknown`；`scope=all` 另外包括有证据的 `unrelated`。不得只凭标题无“电气”判无关。
 `view=recent / upcoming / history / undated`；`undated` 返回业务日期未知项，入口始终可达并保持学校等条件。
 业务日期：`date_basis=event` 采用 `event_date`，`publication` 采用 `published_date`；普通公告及无活动安排的学校线上招聘使用后者。
@@ -228,7 +228,7 @@ URL 获取限于登记且归属已核验的公开来源；企业原文只有作�
 | A01 | 官方列表已含时段/地点，详情不可读时仍正确展示；使用可公开或隔离保管的真实样本 |
 | A02 | 会场、岗位工作地、公司名地名彼此不同的材料，验证地点不混用 |
 | A03 | 无结构化岗位但公告已披露工作地，验证机会和工作地可见 |
-| A04 | 已取未解析、真未披露、不适用、未取得和解析失败材料，验证第 3 节状态 |
+| A04 | 按[字段与证据状态](#3-字段与证据状态)表的每个状态选取材料，逐项核对证据和访客文案 |
 | A05 | 同 ID 改期/仅改截止日期/重复采集，验证身份、历史、时间及摘要幂等 |
 | A06 | 跨学校和校区切换、未知校区，验证目录身份与结果范围 |
 | A07 | 草稿编辑、晚到请求及数据集变更，验证分页不混条件/版本 |

@@ -26,3 +26,19 @@ class InstructionLinks(unittest.TestCase):
                         headings = re.findall(r"^#{1,6} +(.+)$", target.read_text(encoding="utf-8"), re.M)
                         anchors = {re.sub(r"[^\w -]", "", h).lower().replace(" ", "-") for h in headings}
                         self.assertIn(unquote(ref.fragment), anchors)
+
+    def test_acceptance_index(self):
+        contracts = (ROOT / "docs/CONTRACTS.md").read_text(encoding="utf-8")
+        tasks = (ROOT / "docs/TASKS.md").read_text(encoding="utf-8")
+
+        def cases(text):
+            rows = re.findall(r"^\|\s*(A\d+)\s*\|(.+)$", text, re.M)
+            self.assertEqual(len(rows), len(dict(rows)), "duplicate acceptance ID")
+            return dict(rows)
+
+        specs, plan = cases(contracts), cases(tasks)
+        self.assertEqual(specs.keys(), plan.keys())
+        for case, fragment in (("A04", "3-字段与证据状态"), ("A11", "6-受保护维护页与人工操作")):
+            with self.subTest(case=case):
+                self.assertIn(f"](CONTRACTS.md#{fragment})", plan[case])
+        self.assertIn("](#3-字段与证据状态)", specs["A04"])
