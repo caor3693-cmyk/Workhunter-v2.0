@@ -1,14 +1,14 @@
 # GitHub Projects 接续配置
 
-核验日期：2026-10-10。本文件规定项目管理配置的接续方法；示例尚未执行。
+以下是 2026-10-10 的初始配置方法，示例只用于对照。当前入口见 [STATUS](STATUS.md)。
 
 ## 当前状态与边界
 
-**原生 GitHub Project、Board 和 Roadmap 尚未创建。** 当前连接器可维护仓库与 Issues，但未提供可调用的 Projects 接口；当前环境也没有已认证的 CLI 通道。安全登录未完成，本轮不再重复请求登录。
+[#19 的配置回执](https://github.com/caor3693-cmyk/Workhunter-v2.0/issues/19#issuecomment-6107287570) 已提供原生视图链接。先读已有项目、视图及权限，按差异接续。不重复创建，不重复触发已拒绝的登录。
 
-这属于当前会话的授权通道阻塞。GitHub 官方 GraphQL 已支持 `createProjectV2View`、`updateProjectV2View`、`deleteProjectV2View`，不能记录成“GitHub API 不支持视图”。见[官方 Projects schema](https://docs.github.com/en/graphql/reference/projects#createprojectv2view)。
+核对视图 API 时查 [GitHub Projects schema](https://docs.github.com/en/graphql/reference/projects#createprojectv2view)，区分接口能力与当前授权。
 
-目标配置以 [config/project.json](../config/project.json) 为准：owner 为 `caor3693-cmyk`，项目名为 `Workhunter v2.0｜一周重建`，关联本仓库；目标共 19 项，包括 18 个业务/验收 Issue 与 1 个 `PM-SETUP` 管理阻塞 Issue。实际 Project ID、URL 和视图 ID 在成功读回前保持 `null`。
+初始目标配置以 [config/project.json](../config/project.json) 为准：owner 为 `caor3693-cmyk`，项目名为 `Workhunter v2.0｜一周重建`，关联本仓库；目标共 19 项，包括 18 个业务/验收 Issue 与 1 个 `PM-SETUP` 管理 Issue。初始清单的空值不能证明项目不存在。实际 ID、URL 仅在授权回读核实后更新。
 
 仓库中的 Board/ROADMAP 文档可用于开发排期，但不代表原生平台视图已就绪。管理配置阻塞、代码实现、Site 手工验收、正式部署分别记录；本配置任务不发布 Site、不部署服务、不切换现网。
 

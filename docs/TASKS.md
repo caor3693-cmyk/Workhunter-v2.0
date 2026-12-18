@@ -164,33 +164,11 @@
 ## 6. 可直接交给 Codex 的指令
 
 ```text
-在 caor3693-cmyk/Workhunter-v2.0 按当前项目计划开发。
-先读 AGENTS.md、docs/STATUS.md，再读 PRODUCT、CONTRACTS、ROADMAP、TASKS、MANUAL_QA（均在 docs/）。
-八项产品决定 ABAAAAAB 已确认，不再重复询问。
-
-先检查 #19 与 docs/PROJECT_SETUP.md 中的原生 Project/Board/Roadmap 状态。
-如果现成的已授权通道支持 Projects 写入，补齐配置并回读核验真实入口；
-若仍受阻，如实保留 #19，使用 docs/BOARD.md 和 ROADMAP.md 管理可继续的工作，
-不得把文档视图写成原生 Project 已创建，不重复触发已拒绝的登录。
-
-核对当前分支、用户改动、Project/Issue 和上次用户核验结论。
-从最早未完成阶段继续；首次从 S0/W00 开始。
-按 ROADMAP 的一周目标推进，每阶段先在私有 Site 提供可操作版本。
-保留 Python/FastAPI + SQLite + 原生前端，使用独立新库和隔离开发环境；
-Site 的同源代理连接真实 HTTPS 开发 API，不把模拟数据当真实采集或维护成功。
-
-每阶段完成自验后，更新对应功能 Issue 和既有 Gate Issue，
-交付 Site URL、前后端 commit、dataset、真实场景材料、已知限制，
-并按 MANUAL_QA 原编号给出用户操作、预期和“通过/失败/阻塞/未测”反馈模板。
-G0→G1→G2→G3→G4 必须按顺序由用户核验；没有反馈就保持待验。
-收到反馈先查重，补建或更新问题 Issue，记录关联功能/Gate和允许修改路径。
-修复后按原编号请用户复验，PR 用 Refs，不能靠合并自动关闭待验 Issue。
-等待反馈时可继续独立工作；P0/P1 与必需功能失败阻塞对应 Gate 和最终发布。
-
-每次同步 Issue 标签、仓库看板、实际日期、STATUS；原生 Project 可用时同步其字段。
-日常工程选择自行落实。
-不扩大到独立岗位库、全国企业直采、完整名单工程或待遇筛选。
-全部阶段、必需反馈与发布准备完成前，禁止正式部署或切换旧站。
-条件满足后按 PM-RELEASE 的明确目标执行发布与线上复验，保留旧资产可回退。
-最后汇报本阶段成果、实际验证、用户待验清单、Issue/PR、阻塞及下一阶段。
+在 caor3693-cmyk/Workhunter-v2.0 按 AGENTS.md 的范围、分工和验收条件开发。
+对照 docs/STATUS.md、目标分支、实际 Issue、Project 及上次用户核验，从最早未完成阶段接续。
+按需查本页工作包、PRODUCT、CONTRACTS、ROADMAP 和 MANUAL_QA。
+原生视图按 PROJECT_SETUP.md 核实，不重复创建或触发已拒绝的登录。通道受阻时用仓库看板，别把它当作原生视图。
+每阶段同步 Issue 标签、实际日期、仓库看板、STATUS 和可用的 Project 字段。
+提供私有 Site 验收包、已知限制、原编号操作与预期，更新原功能和 Gate Issue，保留用户核验与复验。
+说明实际进展、待验清单、Issue/PR、阻塞和下一步。按 PM-RELEASE 核对发布条件、授权和可回退性。
 ```

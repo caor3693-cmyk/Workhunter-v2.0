@@ -5,7 +5,7 @@
 **仓库：[caor3693-cmyk/Workhunter-v2.0](https://github.com/caor3693-cmyk/Workhunter-v2.0)**
 
 本轮交付管理材料与任务拆分，不开发应用。以下日期是目标；PM-ID 是稳定任务标识，#号及链接指向已创建的 GitHub Issue。
-Issue 索引与仓库版看板见 [BOARD.md](BOARD.md)。原生 Project/Board/Roadmap 尚受访问条件阻塞，Site 尚未实现；实际链接与状态见 [STATUS.md](STATUS.md)。
+Issue 索引与仓库版看板见 [BOARD.md](BOARD.md)。实际状态与管理入口见 [STATUS.md](STATUS.md)。
 产品继续遵循 [PRODUCT.md](PRODUCT.md) 的八项决定；字段和接口见 [CONTRACTS.md](CONTRACTS.md)，工作包详情见 [TASKS.md](TASKS.md)。
 本文件以 S0—S4 安排一周进度和顺序人工核验，保留 W00—W06 工作包；新阶段门槛取代旧 R 阶段的排期表达。
 
@@ -86,7 +86,7 @@ gantt
 
 ## 4. 初始 Issue 拆分
 
-交付范围共 18 项：12 个实施项、5 个阶段人工验收项、1 个正式发布项，均已创建为实际 Issue。另以 [PM-SETUP #19](https://github.com/caor3693-cmyk/Workhunter-v2.0/issues/19) 跟踪尚未完成的原生 Project 视图配置。
+交付范围共 18 项：12 个实施项、5 个阶段人工验收项、1 个正式发布项，均已创建为实际 Issue。另以 [PM-SETUP #19](https://github.com/caor3693-cmyk/Workhunter-v2.0/issues/19) 记录原生 Project 视图配置。
 建 Issue 时把 PM-ID 写进正文并关联实际编号；不得把 PM-ID 冒充原生 sub-issue 或依赖关系。
 
 | PM-ID | 建议标题 | 工作包/阶段 | 优先级 | 目标日期 |
