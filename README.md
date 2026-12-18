@@ -11,13 +11,13 @@
 3. [执行任务](docs/TASKS.md)：工作包顺序、允许改动范围、验收与 Codex 指令。
 4. [当前状态](docs/STATUS.md)：当前实际完成情况、发布状态及下一步。
 
-项目排期与追踪见 [任务看板](docs/BOARD.md)、[一周路线图](docs/ROADMAP.md)，每阶段使用 [手工核验清单](docs/MANUAL_QA.md)。实际 Issue 和原生 Project 视图的完成状态统一登记在 STATUS；原生视图尚待 [配置任务 #19](https://github.com/caor3693-cmyk/Workhunter-v2.0/issues/19)。开发从 S0/W00 开始，先交付私有 Site，G0—G4 逐项验收后才正式上线。
+[初始任务索引](docs/BOARD.md)、[原排期](docs/ROADMAP.md) 和 [手工核验](docs/MANUAL_QA.md) 保留阶段关系。开工按 [STATUS](docs/STATUS.md) 核对目标分支、实际 Issue 和用户验收结论。
 
 开发者先读 [AGENTS.md](AGENTS.md)。规范版本为 1.1；八项产品范围保持不变，本次补充一周排期和阶段验收。产品名称中的 v2.0 与规范版本不是同一编号。
 
 ## 启动说明
 
-首个实现工作包需要交付并实测安装、初始化独立数据库、启动页面、手动刷新、运行验证等命令，再在本节更新。不要从旧工程复制未在本仓库验证的启动命令。实现进度只维护在 `docs/STATUS.md`。
+此分支提供规格和检查。请在实现分支核对实测过的安装、独立库初始化、页面启动、手动刷新和验证方法，不沿用旧工程的未验证命令。
 
 ## 数据与公开材料
 
